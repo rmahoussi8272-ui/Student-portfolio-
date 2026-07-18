@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Richard Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f4f7f9;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #0f766e;
+            padding: 18px;
+        }
+
+        nav {
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: white;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .page-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .page-title h1 {
+            color: #0f766e;
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, .1);
+        }
+
+        .card h2 {
+            color: #0f766e;
+            margin-bottom: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .video-box {
+            height: 300px;
+            border: 2px dashed #0f766e;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            background: #fafafa;
+            overflow: hidden;
+        }
+
+        video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        footer {
+            margin-top: 40px;
+            background: #0f766e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width:768px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .page-title h1 {
+                font-size: 30px;
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <nav>
+
+            <div class="logo">Richard Portfolio</div>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="planner.html">Planner</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <div class="container">
+
+        <div class="page-title">
+
+            <h1>About Me</h1>
+
+            <p>Computer Science Student | Miva Open University</p>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Biography</h2>
+
+            <p>
+
+                My name is <strong>Richard Mahoussi Oluwaseyi</strong>. I am currently studying Computer Science at Miva
+                Open University. I enjoy learning web technologies, solving programming problems and developing useful
+                applications. This portfolio was developed as part of my COS106 Web Technologies Lab Assessment.
+
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Student Information</h2>
+
+            <table>
+
+                <tr>
+                    <td><strong>Full Name</strong></td>
+                    <td>Richard Mahoussi Oluwaseyi</td>
+                </tr>
+
+                <tr>
+                    <td><strong>Email</strong></td>
+                    <td>r.mahoussi8272@miva.edu.ng</td>
+                </tr>
+
+                <tr>
+                    <td><strong>Department</strong></td>
+                    <td>B.Sc. Computer Science</td>
+                </tr>
+
+                <tr>
+                    <td><strong>Matric Number</strong></td>
+                    <td>2025/B/CSC/0468</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Skills</h2>
+
+            <ul>
+
+                <li>HTML</li>
+
+                <li>CSS</li>
+
+                <li>JavaScript</li>
+
+                <li>Problem Solving</li>
+
+                <li>Computer Fundamentals</li>
+
+            </ul>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Hobbies</h2>
+
+            <ul>
+
+                <li>Reading</li>
+
+                <li>Coding</li>
+
+                <li>Playing Football</li>
+
+                <li>Listening to Music</li>
+
+                <li>Learning New Technologies</li>
+
+            </ul>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Introduction Video</h2>
+
+            <div class="video-box">
+
+                <video controls>
+
+                    <source src="assets/intro.mp4" type="video/mp4">
+
+                    Your browser does not support video.
+
+                </video>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+
+        <p>&copy; 2026 Richard Mahoussi Oluwaseyi. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>
